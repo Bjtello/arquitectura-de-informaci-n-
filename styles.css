@@ -1,0 +1,81 @@
+.contenedor-principal {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.barra-navegacion {
+    grid-area: 1/1/2/4;
+    height: 100px;
+    background-color: #ff1e1e;
+}
+
+.hero {
+    grid-area: 2/1/3/4;
+    height: 200px;
+    background-color: #1e90ff;
+}
+
+/* Unifiqué main y .tarjetas */
+main.tarjetas {
+    grid-area: 3/1/5/4;
+    min-height: 400px; 
+    background-color: #ffffff;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px; /* Cambié el gap de 100px a 20px para que encaje mejor */
+}
+
+.tarjeta1 {
+    grid-area: 1/1/2/2;
+    min-height: 400px;
+    background-color: #ff1e1e;
+}
+
+
+.tarjeta2 {
+    grid-area: 1 / 2 / 2 / 4; 
+    min-height: 400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    background-color: #f0f0f0; 
+}
+
+.tarjeta_curso1 {
+    grid-area: 1 / 1 / 2 / 2; 
+    background-color: #ff1e1e;
+}
+
+.tarjeta_curso2 {
+    grid-area: 1 / 2 / 2 / 3; 
+    background-color: #bbbbbb;
+}
+
+.tarjeta_curso3 {
+    grid-area: 1 / 3 / 2 / 4; 
+    background-color: #e5ea5d;
+}
+
+.tarjeta_curso4 {
+    grid-area: 2 / 1 / 3 / 2; 
+    background-color: #1e90ff;
+}
+
+.tarjeta_curso5 {
+    grid-area: 2 / 2 / 3 / 3; 
+    background-color: #32cd32;
+}
+
+.tarjeta_curso6 {
+    grid-area: 2 / 3 / 3 / 4; 
+    background-color: #ffa500;
+}
+
+.footer {
+    grid-area: 6/1/7/4;
+    height: 100px;
+    background-color: #fe0000;
+}
